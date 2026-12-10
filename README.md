@@ -8,11 +8,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=F4B8C8&center=true&vCenter=true&width=680&lines=Welcome+to+Kayra's+Workspace;Artificial+Intelligence+Operations+Student;Building+Python+Tools+%26+In-Game+Overlays;Open+to+Internships+%26+Tech+Collaborations" alt="Typing SVG" />
 </div>
 
-<!-- 2. Sayfa Açıldığında Otomatik ve Sürekli Oynayan GIF -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/PCFKaira/PCFKaira/main/banner.gif" width="85%" alt="Kayra Banner GIF" />
-</p>
-
 <!-- İletişim & Profil Rozetleri -->
 <div align="center">
   <a href="mailto:mkayraerdogan2007@gmail.com">
