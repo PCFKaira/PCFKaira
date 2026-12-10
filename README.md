@@ -16,6 +16,7 @@
   <a href="https://github.com/PCFKaira">
     <img src="https://img.shields.io/badge/GitHub-1a191d?style=for-the-badge&logo=github&logoColor=f4b8c8" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=PCFKaira&color=d46a84&style=for-the-badge&label=PROFILE+VIEWS" />
 </div>
 
 ---
@@ -40,17 +41,24 @@
 
 ---
 
-### 📊 GitHub Analytics & Activity
+### 🔮 Core Focus & Development Areas
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=PCFKaira&show_icons=true&bg_color=1a191d&title_color=f4b8c8&text_color=eae6e8&icon_color=d46a84&border_color=3d3942" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PCFKaira&layout=compact&bg_color=1a191d&title_color=f4b8c8&text_color=eae6e8&border_color=3d3942" />
+
+| ✦ Area | ✦ Technologies & Approach |
+| :--- | :--- |
+| **🤖 AI & Automation** | Python scripting, AI-assisted workflows, prompt engineering & data processing |
+| **🖥️ Desktop & Overlays** | Lightweight system utilities, non-intrusive HUDs & real-time screen translation tools |
+| **🎨 UI / UX & Visuals** | High-contrast dark mode interfaces, custom CSS styling & digital asset workflows |
+
 </div>
 
-<!-- Animated Contribution Activity Graph -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PCFKaira&bg_color=1a191d&color=f4b8c8&line=d46a84&point=ffffff&area=true&area_color=d46a84&border_color=3d3942" width="95%" />
-</div>
+---
+
+### 🦇 Currently Working On
+
+- 🔹 **In-Game Real-Time Translation Overlay:** Developing a lightweight, customizable subtitle overlay utility designed to run smoothly alongside PC games without interfering with system performance.
+- 🔹 **AI & Programming Foundations:** Mastering Python architecture, algorithmic problem solving, and practical AI integration through university coursework and personal builds.
 
 <!-- Animated Footer Wave -->
 <div align="center">
