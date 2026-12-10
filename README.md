@@ -21,8 +21,8 @@
 
 ---
 
-<!-- Character GIF on the Right, Bio & Tech Stack on the Left -->
-<img align="right" width="250" src="./character.gif" alt="Character Animation" />
+<!-- Character GIF on the Right, Bio on the Left -->
+<img align="right" width="240" src="./character.gif" alt="Character Animation" />
 
 ### 🥀 About Me
 
@@ -30,12 +30,6 @@
 - 💻 **Current Focus:** Building desktop utilities, real-time in-game translation overlays, and automation scripts using **Python**.
 - 🚀 **Career Goal:** Actively learning modern AI workflows and software development; open to internships and collaborative projects.
 - 🎨 **Style:** Passionate about dark-mode UI design, high-contrast aesthetics, and functional tools.
-
-### 🛠️ Languages & Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,vscode,git,github,html,css,js&theme=dark" />
-</p>
 
 <br clear="both"/>
 
