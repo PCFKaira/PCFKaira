@@ -1,8 +1,6 @@
-<!-- Animated Gothic Rose & Charcoal Wave Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:121214,50:3a232d,100:d46a84&height=210&section=header&text=Hi%2C%20I'm%20Kayra&fontSize=42&fontColor=f4b8c8&animation=fadeIn&fontAlignY=38&desc=AI%20Operator%20Student%20%7C%20Python%20%26%20Software%20Developer&descAlignY=58&descColor=eae6e8" width="100%" />
+  <img src="https://raw.githubusercontent.com/PCFKaira/PCFKaira/main/banner.gif" width="100%" />
 </div>
-
 <!-- Animated Typing Subtitle -->
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=F4B8C8&center=true&vCenter=true&width=680&lines=Artificial+Intelligence+Operations+Student;Developing+Python+Utilities+%26+Game+Overlays;Open+to+Internships+%26+Tech+Collaborations;Clean+Code+with+a+Dark+Gothic+Aesthetic" alt="Typing SVG" />
